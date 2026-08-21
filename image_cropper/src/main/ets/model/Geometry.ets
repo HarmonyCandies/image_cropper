@@ -538,8 +538,8 @@ export namespace geometry {
     }
 
     // 计算增加边距后的矩形
-    public inflateRect(rect: Rect): EdgeInsets {
-      return new EdgeInsets(
+    public inflateRect(rect: Rect): Rect {
+      return new Rect(
         rect.left - this.left,
         rect.top - this.top,
         rect.right + this.right,
